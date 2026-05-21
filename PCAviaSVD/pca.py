@@ -1,8 +1,4 @@
 import numpy as np 
-import pandas as pd
-import plotly.express as px
-import plotly.graph_objects as go
-
 x  = np.array([[1,2,1],
        [3,5,4],
        [4,7,6]])
